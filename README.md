@@ -29,3 +29,14 @@ IPS on OPNSense: https://deepwiki.com/opnsense/docs/6-intrusion-prevention-syste
 Plasma Firewall GUI for firewalld: https://www.zdnet.com/tech/kde-plasma-free-firewall-gui-fedora/
 
 HuggingFace AI Agent attack report: https://metr.org/hugging-face-incident-report-aug-2026.pdf
+
+Running Proxmox over wifi: https://github.com/ThomasRives/Proxmox-over-wifi
+
+
+Useful software
+---------------
+RustDesk (TeamViewer alternative): https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/
+
+Proxmox: https://www.proxmox.com/en/downloads
+
+Tailscale: https://tailscale.com/
